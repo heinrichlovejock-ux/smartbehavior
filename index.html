@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Behavior System</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#4e73df">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f6f9;
+}
+header {
+    background: #4e73df;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+section {
+    padding: 15px;
+}
+input, select, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+}
+button {
+    background: #4e73df;
+    color: white;
+    border: none;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+th {
+    background: #4e73df;
+    color: white;
+}
+.card {
+    background: white;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2>Smart Behavior System</h2>
+</header>
+
+<section>
+
+<div class="card">
+<h3>Add Student</h3>
+<input id="studentName" placeholder="Student Name">
+<input id="parentName" placeholder="Parent Name">
+<input id="parentContact" placeholder="Parent Contact">
+<button onclick="addStudent()">Add Student</button>
+</div>
+
+<div class="card">
+<h3>Log Incident</h3>
+<select id="incidentStudent"></select>
+<input type="date" id="incidentDate">
+<select id="severity">
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+<option>Critical</option>
+</select>
+<textarea id="incidentDetails" placeholder="Incident details"></textarea>
+<button onclick="addIncident()">Log Incident</button>
+</div>
+
+<div class="card">
+<h3>Students</h3
